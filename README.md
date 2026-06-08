@@ -32,13 +32,17 @@ python brute_force_simulator.py
 
 Sample Run
 
-Input:
+Example Input:
 
 12345
 
-Output:
+Example Output:
 
 Password Found Successfully
+
+Password: 12345
+
+Total Attempts: 12345
 
 Password: 12345
 
@@ -57,6 +61,8 @@ README.md
 brute_force_simulator.py
 
 Learning Outcomes
+
+Understanding how brute force attacks work and why strong passwords are important
 
 Python programming
 
